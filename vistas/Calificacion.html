@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/Styles/Calificacion.css" />
+  <script src="../js/utils.js"></script>
+  <script src="../js/calificacion.js"></script>
+  <title>Calificar Trueque</title>
+</head>
+<body>
+  <!-- Barra de navegación -->
+  <nav class="navbar">
+   <a href="../index.html">
+    <div class="logo-nav">
+      <img src="/img/logo-trukea.png"  alt="logo" class="nav-logo" />
+    </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/vistas/SolicitudesRecibidas.html">Solicitudes</a></li>
+      <li><a href="/vistas/ExplorarTrueque.html">Explorar Trueques</a></li>
+      <li><a href="/vistas/Perfil.html">Mi Perfil</a></li>
+      <li><a href="#"><img src="/img/notificaciones.png" alt="Notificaciones" class="icono" /></a></li>
+    </ul>
+  </nav>
+
+  <!-- Alerta -->
+ <div class="alerta">
+   ¡Tu opinión cuenta! Califica con honestidad para ayudar a otros usuarios a tener mejores experiencias.
+  </div> 
+
+  <!-- Vista Calificación -->
+  <main class="contenedor-calificacion">
+    <h1><img src="/img/calificacion.png" class="icono-perfil"> Califica tu Experiencia</h1>
+    
+    <div class="info-trueque">
+      <h3>Información del Trueque</h3>
+      <p id="trueque-info">Cargando información del trueque...</p>
+    </div>
+
+    <div class="imagenes-contenedor">
+      <div class="imagen-box">
+        <img src="/img/logo-trukea.png" alt="Producto deseado" class="preview-imagen" 
+             onerror="this.src='/img/logo-trukea.png'; this.alt='Sin imagen disponible';" />
+        <div class="producto-info">
+          <h4>Producto Deseado</h4>
+          <p id="producto-deseado-nombre">Cargando...</p>
+        </div>
+      </div>
+
+      <div class="flecha">→</div>
+
+      <div class="imagen-box">
+        <img src="/img/logo-trukea.png" alt="Producto ofrecido" class="preview-imagen" 
+             onerror="this.src='/img/logo-trukea.png'; this.alt='Sin imagen disponible';" />
+        <div class="producto-info">
+          <h4>Producto Ofrecido</h4>
+          <p id="producto-ofrecido-nombre">Cargando...</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="estado-trueque">Fecha - Finalizado</p>
+
+    <p class="pregunta">¿Cómo calificarías a este usuario?</p>
+    <div class="estrellas">
+      <span>☆</span><span>☆</span><span>☆</span><span>☆</span><span>☆</span>
+    </div>
+
+    <input type="text" placeholder="Deja un comentario sobre la experiencia" class="comentario" />
+    <button class="btn-calificar">Enviar Calificación</button>
+  </main>
+</body>
+</html>

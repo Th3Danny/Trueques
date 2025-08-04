@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+  <title>Solicitudes de Trueques Recibidas</title>
+  <link rel="stylesheet" href="../Styles/SolicitudesRecibidas.css" />
+</head>
+<body>
+
+  <!-- Barra de navegación -->
+  <nav class="navbar">
+    <a href="../index.html">
+    <div class="logo-nav">
+      <img src="/img/logo-trukea.png"  alt="logo" class="nav-logo" />
+    </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/vistas/ExplorarTrueque.html">Explorar Trueques</a></li>
+      <li><a href="/vistas/MisProductos.html">Mis Productos</a></li>
+      <li><a href="/vistas/Perfil.html">Mi Perfil</a></li>
+      <li><a href="#"><img src="/img/notificaciones.png" alt="Notificaciones" class="icono" /></a></li>
+    </ul>
+  </nav>
+
+  <!-- Mensaje de confirmación -->
+  <!--<div class="alerta-aceptado">✅ Solicitud de trueque aceptada.</div>-->
+
+<h2><img src="/img/solicitudes.png"  class=""icono-perfil> Solicitudes Recibidas</h2>
+<div class="tabs">
+  <button class="active">Solicitudes recibidas</button>
+  <a href="/vistas/SolicitudesEnviadas.html" class="tab-btn">Solicitudes enviadas</a>
+</div>
+
+<!-- Contenedor principal de solicitudes -->
+<div id="loading" class="loading">Cargando solicitudes...</div>
+<div id="error" class="error" style="display: none;"></div>
+<section id="solicitudes" class="solicitudes-contenedor" style="display: none;"></section>
+
+  </main>
+
+</body>
+<script src="../js/utils.js"></script>
+<script src="../js/SolicitasRecibidas.js"></script>
+</html>

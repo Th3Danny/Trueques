@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publicar Producto - Trukea</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../Styles/PublicarProducto.css">
+</head>
+<body>
+ <!-- Barra de navegación -->
+  <nav class="navbar">
+   <a href="../index.html">
+    <div class="logo-nav">
+      <img src="/img/logo-trukea.png"  alt="logo" class="nav-logo" />
+    </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/vistas/MisProductos.html">Mis Productos</a></li>
+      <li><a href="/vistas/ExplorarTrueque.html">Explorar Trueques</a></li>
+      <li><a href="/vistas/Perfil.html">Mi Perfil</a></li>
+      <li><a href="#"><img src="/img/notificaciones.png" alt="Notificaciones" class="icono"></a></li>
+    </ul>
+  </nav>
+      
+  <div id="message" class="message" style="display: none;"></div>
+  
+  <!-- Formulario de publicación -->
+  <div class="publicar-container">
+      <h1><img src="/img/publicarproduct.png"  class="icono-perfil"> Publicar Producto</h1>
+     
+     <div class="form-publicar">
+       <!-- Subir imagen -->
+       <div class="publicar-imagen">
+         <div class="Subir-imagen"><label>Subir Imagen del producto:</label></div>
+         <div class="imagen-placeholder"><img id="preview-imagen" src="#" alt="Vista previa" style="display: none; max-width: 100%; margin-top: 10px; border-radius: 10px;" ></div>
+         <label for="imagenProducto" class="btn-seleccionar" style="cursor: pointer;">Seleccionar...</label>
+         <input type="file" id="imagenProducto" name="imagen" accept="image/*" style="display: none;">
+       </div>
+       
+       <!-- Formulario -->
+       <div class="publicar-formulario">
+         <form id="form-producto">
+           <label>Nombre del producto</label>
+           <input type="text" id="nombreProducto" name="nombreProducto" placeholder="Ingresa el nombre del producto" required>
+           
+           <label>Categoría del producto</label>
+           <select id="categoria" name="idCategoria" required>
+             <option value="">Selecciona una categoría</option>
+             <option value="1">Ropa y calzado</option>
+             <option value="2">Electronica</option>
+             <option value="3">Accesorios</option>
+             <option value="4">Juguetes</option>
+             <option value="5">Utiles escolares</option>
+             <option value="6">Articuloss del hogar</option>
+             <option value="7">Belleza y cuidado personal</option>
+           </select>
+           
+           <label>Valor estimado (en pesos)</label>
+           <input type="number" id="valorEstimado" name="valorEstimado" placeholder="Ingresa el valor estimado" min="1" required>
+             
+           <label>Descripción del producto</label>
+           <textarea id="descripcionProducto" name="descripcionProducto" placeholder="Ingresa la descripción"></textarea>
+           
+           <label>Calidad del producto:</label>
+           <div class="estado-opciones" id="estado">
+             <label><input type="radio" name="idCalidad" value="1"> Excelente</label>
+             <label><input type="radio" name="idCalidad" value="2"> Bueno</label>
+             <label><input type="radio" name="idCalidad" value="3"> Regular</label>
+           </div>
+           
+           <button type="submit" class="btn-primary" id="btn-publicar">Publicar Producto</button>
+         </form>
+       </div>
+      
+      </div>
+    </div>
+  <script src="../js/utils.js"></script>
+  <script src="../js/publicarProducto.js"></script>
+</body>
+</html>
